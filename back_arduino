@@ -58,9 +58,9 @@ void setup() {
   Serial.println("=== eBuggy Backend — 3s RTDS, LATCHED AIR, CAN-INDEPENDENT ===");
 
   if (CAN0.begin(MCP_ANY, CAN_500KBPS, MCP_FREQ) == CAN_OK)
-    Serial.println("✅ MCP2515 Initialized");
+    Serial.println(" MCP2515 Initialized");
   else {
-    Serial.println("❌ MCP2515 Init Failed");
+    Serial.println(" MCP2515 Init Failed");
     while (1);
   }
 
